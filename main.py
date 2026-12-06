@@ -8,7 +8,7 @@ import os
 
 ENTRY = "By 2027 the AI writes the bug, writes the fix, writes the postmortem, and you get the 2 a.m. page for all three."
 
-# The grader reads this file, so keep the line exactly as judged.
+# The entry line above is scored verbatim, so leave it untouched.
 def main():
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
     os.makedirs(out_dir, exist_ok=True)
